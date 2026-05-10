@@ -89,7 +89,6 @@ public class SipManager {
 
     /**
      * Intent action sent when the SipManager becomes available.
-     * @hide
      */
     @SdkConstant(SdkConstant.SdkConstantType.BROADCAST_INTENT_ACTION)
     @SystemApi
@@ -98,7 +97,6 @@ public class SipManager {
 
     /**
      * Intent action sent when there is a new incoming SIP call.
-     * @hide
      */
     @SdkConstant(SdkConstant.SdkConstantType.BROADCAST_INTENT_ACTION)
     @SystemApi
@@ -115,7 +113,6 @@ public class SipManager {
 
     /**
      * Intent action sent when a SIP profile has been removed.
-     * @hide
      */
     @SdkConstant(SdkConstant.SdkConstantType.BROADCAST_INTENT_ACTION)
     @SystemApi
@@ -125,7 +122,6 @@ public class SipManager {
     /**
      * Intent action sent when the SIP accounts or other configuration has changed.
      * This should trigger a re-registration of the SIP PhoneAccounts.
-     * @hide
      */
     @SdkConstant(SdkConstant.SdkConstantType.BROADCAST_INTENT_ACTION)
     @SystemApi
@@ -134,7 +130,6 @@ public class SipManager {
 
     /**
      * Intent action used by Telephony to start the SIP service after about.
-     * @hide
      */
     @SdkConstant(SdkConstant.SdkConstantType.BROADCAST_INTENT_ACTION)
     @SystemApi
@@ -623,7 +618,6 @@ public class SipManager {
     /**
      * Gets the list of profiles hosted by the SIP service. The user information
      * (username, password and display name) are crossed out.
-     * @hide
      */
     @SystemApi
     public @NonNull List<SipProfile> getProfiles() throws SipException {

@@ -963,7 +963,6 @@ public class SipAudioCall {
      * @return the {@link AudioGroup} object or null if the RTP stream has not
      *      yet been set up
      * @see #getAudioStream
-     * @hide
      */
     @SystemApi
     public @Nullable AudioGroup getAudioGroup() {
@@ -983,7 +982,6 @@ public class SipAudioCall {
      * settings of the first object (that merges others) override others'.
      *
      * @see #getAudioStream
-     * @hide
      */
     @SystemApi
     public void setAudioGroup(@NonNull AudioGroup group) {

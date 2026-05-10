@@ -492,7 +492,6 @@ public class SipProfile implements Parcelable, Serializable, Cloneable {
      * Gets the calling process's Uid in the sip settings.
      *
      * @return the calling process's Uid in the sip settings.
-     * @hide
      */
     @SystemApi
     public int getCallingUid() {
