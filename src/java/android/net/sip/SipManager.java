@@ -16,6 +16,7 @@
 
 package android.net.sip;
 
+import android.annotation.Hide;
 import android.annotation.NonNull;
 import android.annotation.SdkConstant;
 import android.annotation.SystemApi;
@@ -106,8 +107,8 @@ public class SipManager {
     /**
      * Action string for the add-phone intent.
      * Internal use only.
-     * @hide
      */
+    @Hide
     public static final String ACTION_SIP_ADD_PHONE =
             "com.android.phone.SIP_ADD_PHONE";
 
@@ -139,8 +140,8 @@ public class SipManager {
     /**
      * Part of the ACTION_SIP_ADD_PHONE and ACTION_SIP_REMOVE_PHONE intents.
      * Internal use only.
-     * @hide
      */
+    @Hide
     public static final String EXTRA_LOCAL_URI = "android:localSipUri";
 
     private static final String TAG = "SipManager";
@@ -496,8 +497,8 @@ public class SipManager {
      * @param callId the call ID of the incoming call
      * @param sessionDescription the session description of the incoming call
      * @return the incoming call intent
-     * @hide
      */
+    @Hide
     public static Intent createIncomingCallBroadcast(String callId,
             String sessionDescription) {
         Intent intent = new Intent();

@@ -16,6 +16,7 @@
 
 package android.net.sip;
 
+import android.annotation.Hide;
 import android.os.RemoteException;
 import android.telephony.Rlog;
 
@@ -67,8 +68,8 @@ public final class SipSession {
 
         /**
          * When ending a call.
-         * @hide
          */
+        @Hide
         public static final int ENDING_CALL = 10;
 
         /** Not defined. */
@@ -169,11 +170,10 @@ public final class SipSession {
 
         /**
          * Called when the call is being transferred to a new one.
-         *
-         * @hide
          * @param newSession the new session that the call will be transferred to
          * @param sessionDescription the new peer's session description
          */
+        @Hide
         public void onCallTransferring(SipSession newSession,
                 String sessionDescription) {
         }

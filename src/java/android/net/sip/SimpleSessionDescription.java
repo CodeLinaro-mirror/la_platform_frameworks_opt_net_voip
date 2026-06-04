@@ -16,6 +16,8 @@
 
 package android.net.sip;
 
+import android.annotation.Hide;
+
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Locale;
@@ -52,8 +54,8 @@ import java.util.Locale;
  * a=fmtp:127 0-15
  * a=sendrecv
  * </pre>
- * @hide
  */
+@Hide
 public class SimpleSessionDescription {
     private final Fields mFields = new Fields("voscbtka");
     private final ArrayList<Media> mMedia = new ArrayList<Media>();
