@@ -15,12 +15,14 @@
  */
 
 package android.net.sip;
+import android.annotation.Hide;
+
 
 /**
  * Adapter class for {@link ISipSessionListener}. Default implementation of all
  * callback methods is no-op.
- * @hide
  */
+@Hide
 public class SipSessionAdapter extends ISipSessionListener.Stub {
     public void onCalling(ISipSession session) {
     }

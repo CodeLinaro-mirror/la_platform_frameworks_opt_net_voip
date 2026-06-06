@@ -16,6 +16,7 @@
 
 package android.net.sip;
 
+import android.annotation.Hide;
 import android.annotation.NonNull;
 import android.annotation.Nullable;
 import android.annotation.SystemApi;
@@ -351,8 +352,8 @@ public class SipAudioCall {
      * Gets the {@link SipSession} that carries this call.
      *
      * @return the session object that carries this call
-     * @hide
      */
+    @Hide
     public SipSession getSipSession() {
         synchronized (mLock) {
             return mSipSession;
@@ -943,8 +944,8 @@ public class SipAudioCall {
      *
      * @return the {@link AudioStream} object or null if the RTP stream has not
      *      yet been set up
-     * @hide
      */
+    @Hide
     public AudioStream getAudioStream() {
         synchronized (mLock) {
             return mAudioStream;
@@ -963,7 +964,6 @@ public class SipAudioCall {
      * @return the {@link AudioGroup} object or null if the RTP stream has not
      *      yet been set up
      * @see #getAudioStream
-     * @hide
      */
     @SystemApi
     public @Nullable AudioGroup getAudioGroup() {
@@ -983,7 +983,6 @@ public class SipAudioCall {
      * settings of the first object (that merges others) override others'.
      *
      * @see #getAudioStream
-     * @hide
      */
     @SystemApi
     public void setAudioGroup(@NonNull AudioGroup group) {

@@ -16,6 +16,7 @@
 
 package android.net.sip;
 
+import android.annotation.Hide;
 import android.annotation.SystemApi;
 import android.os.Parcel;
 import android.os.Parcelable;
@@ -349,8 +350,8 @@ public class SipProfile implements Parcelable, Serializable, Cloneable {
      * Gets the SIP URI of this profile.
      *
      * @return the SIP URI of this profile
-     * @hide
      */
+    @Hide
     public SipURI getUri() {
         return (SipURI) mAddress.getURI();
     }
@@ -374,8 +375,8 @@ public class SipProfile implements Parcelable, Serializable, Cloneable {
      * Gets the SIP address of this profile.
      *
      * @return the SIP address of this profile
-     * @hide
      */
+    @Hide
     public Address getSipAddress() {
         return mAddress;
     }
@@ -492,7 +493,6 @@ public class SipProfile implements Parcelable, Serializable, Cloneable {
      * Gets the calling process's Uid in the sip settings.
      *
      * @return the calling process's Uid in the sip settings.
-     * @hide
      */
     @SystemApi
     public int getCallingUid() {

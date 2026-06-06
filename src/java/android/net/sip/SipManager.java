@@ -16,6 +16,7 @@
 
 package android.net.sip;
 
+import android.annotation.Hide;
 import android.annotation.NonNull;
 import android.annotation.SdkConstant;
 import android.annotation.SystemApi;
@@ -89,7 +90,6 @@ public class SipManager {
 
     /**
      * Intent action sent when the SipManager becomes available.
-     * @hide
      */
     @SdkConstant(SdkConstant.SdkConstantType.BROADCAST_INTENT_ACTION)
     @SystemApi
@@ -98,7 +98,6 @@ public class SipManager {
 
     /**
      * Intent action sent when there is a new incoming SIP call.
-     * @hide
      */
     @SdkConstant(SdkConstant.SdkConstantType.BROADCAST_INTENT_ACTION)
     @SystemApi
@@ -108,14 +107,13 @@ public class SipManager {
     /**
      * Action string for the add-phone intent.
      * Internal use only.
-     * @hide
      */
+    @Hide
     public static final String ACTION_SIP_ADD_PHONE =
             "com.android.phone.SIP_ADD_PHONE";
 
     /**
      * Intent action sent when a SIP profile has been removed.
-     * @hide
      */
     @SdkConstant(SdkConstant.SdkConstantType.BROADCAST_INTENT_ACTION)
     @SystemApi
@@ -125,7 +123,6 @@ public class SipManager {
     /**
      * Intent action sent when the SIP accounts or other configuration has changed.
      * This should trigger a re-registration of the SIP PhoneAccounts.
-     * @hide
      */
     @SdkConstant(SdkConstant.SdkConstantType.BROADCAST_INTENT_ACTION)
     @SystemApi
@@ -134,7 +131,6 @@ public class SipManager {
 
     /**
      * Intent action used by Telephony to start the SIP service after about.
-     * @hide
      */
     @SdkConstant(SdkConstant.SdkConstantType.BROADCAST_INTENT_ACTION)
     @SystemApi
@@ -144,8 +140,8 @@ public class SipManager {
     /**
      * Part of the ACTION_SIP_ADD_PHONE and ACTION_SIP_REMOVE_PHONE intents.
      * Internal use only.
-     * @hide
      */
+    @Hide
     public static final String EXTRA_LOCAL_URI = "android:localSipUri";
 
     private static final String TAG = "SipManager";
@@ -501,8 +497,8 @@ public class SipManager {
      * @param callId the call ID of the incoming call
      * @param sessionDescription the session description of the incoming call
      * @return the incoming call intent
-     * @hide
      */
+    @Hide
     public static Intent createIncomingCallBroadcast(String callId,
             String sessionDescription) {
         Intent intent = new Intent();
@@ -623,7 +619,6 @@ public class SipManager {
     /**
      * Gets the list of profiles hosted by the SIP service. The user information
      * (username, password and display name) are crossed out.
-     * @hide
      */
     @SystemApi
     public @NonNull List<SipProfile> getProfiles() throws SipException {
