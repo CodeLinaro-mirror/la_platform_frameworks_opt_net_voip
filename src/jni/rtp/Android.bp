@@ -38,7 +38,7 @@ cc_library_shared {
     shared_libs: [
         "libandroid_runtime",
         "libaudioclient",
-        "libaudiofoundation",
+        "libaudiofoundation_system",
         "libbinder",
         "libcutils",
         "liblog",
